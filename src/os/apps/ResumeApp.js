@@ -33,7 +33,7 @@ const HtmlResume = () => (
 const ResumeApp = () => {
     // Mobile browsers usually refuse inline PDFs — phones get the HTML version
     const phone = useOSMode() === 'phone';
-    const pdfSrc = process.env.PUBLIC_URL + resumeUrl;
+    const pdfSrc = resumeUrl;
 
     return (
         <div className='xp-app'>
